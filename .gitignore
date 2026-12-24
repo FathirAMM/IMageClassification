@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+COVID-19_Radiography_Dataset/
+*.zip
+models/
+kaggle.json
